@@ -261,7 +261,7 @@ namespace CryptoNote
 
         /* Blocks with version 7 start AFTER this height, so the first v7 block is 4000000.
            Version 7 enables 10 MB blocks, no reward penalty and larger max tx size. */
-        const uint32_t UPGRADE_HEIGHT_V7 = 3499799;
+        const uint32_t UPGRADE_HEIGHT_V7 = 3499999;
 
         const uint32_t UPGRADE_HEIGHT_CURRENT = UPGRADE_HEIGHT_V7;
 
@@ -290,7 +290,7 @@ namespace CryptoNote
             2200000, // 14 - Minimum Fee Per Byte, Normal TX Max Output Count
             2400000, // 15 -  Free Space 
             2600000, // 16 -  Free Space
-            3499800,  // 17 -  Upgrade Height V7 (first v7 block; 10 MB blocks, no reward penalty, larger max tx)
+            3500000,  // 17 -  Upgrade Height V7 (first v7 block; 10 MB blocks, no reward penalty, larger max tx)
             28000000, // 18 -  Coinbase Transaction Output Claiming
             30000000, // 19 -  Free Space
         };
@@ -371,9 +371,9 @@ namespace CryptoNote
 
     // P2P Network Configuration Section - This defines our current P2P network version
     // and the minimum version for communication between nodes
-    const uint8_t P2P_CURRENT_VERSION = 14;
+    const uint8_t P2P_CURRENT_VERSION = 15;
 
-    const uint8_t P2P_MINIMUM_VERSION = 13;
+    const uint8_t P2P_MINIMUM_VERSION = 14;
 
     // This defines the minimum P2P version required for lite blocks propogation
     const uint8_t P2P_LITE_BLOCKS_PROPOGATION_VERSION = 4;
@@ -415,8 +415,6 @@ namespace CryptoNote
         {0xc6, 0x1c, 0x4d, 0x6c, 0xcc, 0x12, 0x42, 0x9c, 0x33, 0xd6, 0x35, 0xa5, 0xee, 0xc1, 0x43, 0xd8}};
 
     const char *const SEED_NODES[] = {
-        "138.124.183.11:21688", // USA
- 	    "185.74.222.212:21688", // Hong Kong
         "seedpro1.zent.cash:21688", // seedpro1.zent.cash
         "seedpro2.zent.cash:21688", // seedpro2.zent.cash
         "seedpro3.zent.cash:21688", // seedpro3.zent.cash
