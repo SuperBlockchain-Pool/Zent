@@ -261,7 +261,7 @@ namespace CryptoNote
 
         /* Blocks with version 7 start AFTER this height, so the first v7 block is 4000000.
            Version 7 enables 10 MB blocks, no reward penalty and larger max tx size. */
-        const uint32_t UPGRADE_HEIGHT_V7 = 3999999;
+        const uint32_t UPGRADE_HEIGHT_V7 = 3499799;
 
         const uint32_t UPGRADE_HEIGHT_CURRENT = UPGRADE_HEIGHT_V7;
 
@@ -290,7 +290,7 @@ namespace CryptoNote
             2200000, // 14 - Minimum Fee Per Byte, Normal TX Max Output Count
             2400000, // 15 -  Free Space 
             2600000, // 16 -  Free Space
-            4000000,  // 17 -  Upgrade Height V7 (first v7 block; 10 MB blocks, no reward penalty, larger max tx)
+            3499800,  // 17 -  Upgrade Height V7 (first v7 block; 10 MB blocks, no reward penalty, larger max tx)
             28000000, // 18 -  Coinbase Transaction Output Claiming
             30000000, // 19 -  Free Space
         };
